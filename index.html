@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#19120f" />
+    <title>洞窟救援｜像素動作遊戲</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="cabinet">
+      <header class="marquee" aria-label="遊戲標題">
+        <p class="eyebrow">8-BIT CAVE RESCUE</p>
+        <h1>洞窟救援</h1>
+        <p class="stage-stamp">STAGE 1</p>
+      </header>
+
+      <section class="screen-shell" aria-label="遊戲畫面">
+        <div class="screen-bezel">
+          <canvas id="game" width="768" height="432" aria-label="橫向捲軸動作遊戲"></canvas>
+          <div class="scanlines" aria-hidden="true"></div>
+          <div id="startPanel" class="start-panel">
+            <div class="pixel-skull" aria-hidden="true">☠</div>
+            <p class="start-kicker">ONE PLAYER</p>
+            <h2>朋友被困在洞窟深處</h2>
+            <p>找到 3 把鑰匙、救出夥伴，再抵達右側出口。</p>
+            <button id="startButton" type="button">開始冒險</button>
+            <small>方向鍵 / WASD 移動・Z / 空白鍵跳躍・X 踢擊</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="control-deck" aria-label="遊戲控制">
+        <div class="deck-copy">
+          <p>MISSION 01</p>
+          <strong>KEYS × 3 · RESCUE × 1</strong>
+        </div>
+
+        <div class="touch-controls" aria-label="觸控按鍵">
+          <div class="d-pad">
+            <button data-key="ArrowLeft" class="left" aria-label="向左">◀</button>
+            <button data-key="ArrowUp" class="up" aria-label="向上">▲</button>
+            <button data-key="ArrowDown" class="down" aria-label="向下">▼</button>
+            <button data-key="ArrowRight" class="right" aria-label="向右">▶</button>
+          </div>
+          <div class="action-buttons">
+            <button data-key="KeyX" class="action action-b" aria-label="踢擊"><span>B</span><small>踢擊</small></button>
+            <button data-key="KeyZ" class="action action-a" aria-label="跳躍"><span>A</span><small>跳躍</small></button>
+          </div>
+        </div>
+
+        <div class="utility-buttons">
+          <button id="muteButton" type="button" aria-label="切換音效">SOUND ON</button>
+          <button id="resetButton" type="button">RESET</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>原創像素致敬作品 · 無使用原遊戲圖像或音樂素材</p>
+    </footer>
+    <script src="game.js"></script>
+  </body>
+</html>
